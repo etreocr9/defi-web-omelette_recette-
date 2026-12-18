@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Young+Serif&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+        background-color: #f3e5d8;
+        font-family:'outfit', arial, sans-serif;
+        color: #5f564d;
+        line-height: 1.8;
+        padding: 24px 12px;
+}
+
+.corps{
+        background-color: #fff;
+        max-width: 650px;
+        margin: 0 auto;
+        padding: 28px;
+        border-radius: 24px;
+        
+}
+
+#logo{
+        margin-bottom: 24px;
+}
+
+#logo img{
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 12px;
+}
+
+h1, h2{
+        font-family: 'Young-serif', gerogia, serif;
+        font-weight: 400;
+}
+
+h1{
+        color: #312e2b ;
+        font-size: 2.2rem;
+        line-height: 1.15;
+        margin-bottom: 16px;
+}
+
+h2{
+        color: #854632;
+        font-size: 1.3rem;
+        margin-bottom: 16px;
+}
+
+#prep_time h2 {
+    font-family: 'Outfit', sans-serif;
+    color: #7b284f;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+#avant_propos p {
+    color: #5f564d;
+    margin-bottom: 24px;
+}
+
+li strong {
+    color: #312e2b;
+}
+
+li {
+    margin-bottom: 10px;
+    padding-left: 6px;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #5f564d;
+    margin-top: 24px;
+}
+
+
+section {
+    margin-bottom: 28px;
+}
+
+
+#prep_time {
+    background-color: #fff5fa; 
+    padding: 20px;             
+    border-radius: 12px;       
+}
+
+
+ul, ol {
+    padding-left: 22px;
+}
+
+
+#prep_time li::marker {
+    color: #7b284f; 
+}
+
+#ingredients li::marker,
+#instructions li::marker {
+    color: #854632; 
+    font-weight: 700;
+}
+
+
+hr {
+    border: none;
+    border-top: 1px solid #e3ddd8; 
+    margin: 24px 0;                
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse; 
+}
+
+td {
+    padding: 12px 24px;                   
+    border-bottom: 1px solid #e3ddd8;  
+}
+
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+
+td:last-child {
+    color: #854632;
+    font-weight: 700;
+}
